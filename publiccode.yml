@@ -1,20 +1,14 @@
-﻿# This repository adheres to the publiccode.yml standard by including this
+# This repository adheres to the publiccode.yml standard by including this
 # metadata file that makes public software easily discoverable.
-# More info at https://github.com/italia/publiccode.yml
+# More info at https://github.com/publiccodeyml/publiccode.yml
 
-publiccodeYmlVersion: '0.5.0'
+publiccodeYmlVersion: '0'
 name: Nivola
 url: 'https://github.com/Nivola/nivola.git'
 landingURL: 'https://github.com/nivola'
 softwareVersion: '1.18.2'
 releaseDate: '2026-03-23'
 logo: img/logo.png
-inputTypes:
-  - application/json
-  - text/xml
-outputTypes:
-  - application/json
-  - text/xml
 platforms:
   - web
 categories:
@@ -46,20 +40,6 @@ dependsOn:
     - name: openstack
       version: queens
 
-IT:
-  countryExtensionVersion: '0.2'
-  conforme:
-    lineeGuidaDesign: true
-    modelloInteroperabilita: true
-    misureMinimeSicurezza: true
-    gdpr: true
-  piattaforme:
-    spid: true
-    cie: false
-    anpr: false
-    pagopa: false
-  riuso:
-    codiceIPA: csi_piem
 
 
 maintenance:
@@ -71,8 +51,9 @@ maintenance:
 legal:
   license: EUPL-1.2
   mainCopyrightOwner: CSI Piemonte
-  repoOwner: CSI Piemonte
-  authorsFile: AUTHORS.md
+organisation:
+  name: CSI Piemonte
+  uri: 'urn:x-italian-pa:csi_piem'
 localisation:
   localisationReady: false
   availableLanguages:
@@ -80,7 +61,6 @@ localisation:
 description:
   it:
     localisedName: Nivola
-    genericName: Piattaforma Cloud di gestione
     shortDescription: >-
       Nivola è una piattaforma open source che semplifica l’utilizzo dei servizi
       cloud da parte della pubblica amministrazione
